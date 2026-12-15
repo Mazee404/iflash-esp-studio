@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=iFlash ESP Studio
+GenericName=ESP32 Flasher
+Comment=Build, flash and monitor ESP32 firmware with a dark UI and native espflash
+Exec=iflash-esp-studio
+Icon=iflash-esp-studio
+Terminal=false
+Categories=Development;
+Keywords=ESP32;ESP-IDF;ESP8266;firmware;flash;flasher;serial;esptool;espflash;
+StartupNotify=true
+StartupWMClass=iflash-esp-studio
