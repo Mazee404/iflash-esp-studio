@@ -2,7 +2,6 @@
 
 A lightweight **ESP32 / ESP-IDF flasher** written in **Rust** with a modern dark GUI (egui/eframe) and a blue/azure theme. It compiles a project from source or flashes a prebuilt `.bin` file, detects ESP32 boards on USB/serial ports, flashes them **natively** with [`espflash`](https://crates.io/crates/espflash) compiled into the binary (no Python and no `esptool` needed for flashing), streams all output into a built-in terminal and can update itself from GitHub Releases.
 
-**Dev by Maze404 & Opencode.**
 
 ![iFlash ESP Studio screenshot](docs/Screenshot_3.png)
 
@@ -260,7 +259,3 @@ Building firmware from source requires the real cross-compilers (Xtensa/RISC-V G
 ### How does automatic updating work?
 
 The app checks the configured GitHub Releases feed in the background, compares semantic versions, lets you download and install the new asset with one click, and replaces the running AppImage or executable atomically. The update is applied the next time you start the app. If you publish releases on another host, point `IFLASH_UPDATE_API` to a JSON feed with the same shape as the GitHub Releases API.
-
-### Can Linux have an “exe-like” app that installs without the terminal?
-
-Yes — that is what the **AppImage** in `dist/` is: one executable file, `chmod +x` once (or install it with AppImageLauncher), double-click to run, no system installation and built-in self-update. Future packaging options could include `.deb`/`.rpm` packages or Flatpak for software-centre integration; they would need extra udev/serial-port permissions and access to a local ESP-IDF for source builds.
