@@ -3,7 +3,7 @@
 A lightweight **ESP32 / ESP-IDF flasher** written in **Rust** with a modern dark GUI (egui/eframe) and a blue/azure theme. It compiles a project from source or flashes a prebuilt `.bin` file, detects ESP32 boards on USB/serial ports, flashes them **natively** with [`espflash`](https://crates.io/crates/espflash) compiled into the binary (no Python and no `esptool` needed for flashing), streams all output into a built-in terminal and can update itself from GitHub Releases.
 
 <p align="center">
-  <a href="https://github.com/Maze404/iflash-esp-studio/releases/latest">
+  <a href="https://github.com/Mazee404/iflash-esp-studio/releases/latest">
     <img src="https://img.shields.io/badge/⬇️-Download%20iFlash%20ESP%20Studio-blue?style=for-the-badge" alt="Download iFlash ESP Studio">
   </a>
 </p>
@@ -31,8 +31,6 @@ A lightweight **ESP32 / ESP-IDF flasher** written in **Rust** with a modern dark
 - **Terminal** — real-time stdout/stderr, ANSI sequences stripped, colour-coded lines (errors red, warnings yellow, successes green, app messages blue), auto-scroll, **Copy** to clipboard and **Clear**. After a failed command or flash a practical hint is shown (port permissions, BOOT mode, compile errors, Python environment, ...).
 
 - **Terms of Use & Disclaimer** — shown on first start and must be explicitly accepted (with a **Quit** button to decline). It can be reopened at any time from **Settings → Terms & License**. Acceptance is saved in the configuration file.
-
-![iFlash ESP Studio screenshot](docs/Screenshot_1.png)
 
 ![iFlash ESP Studio screenshot](docs/Screenshot_2.png)
 
